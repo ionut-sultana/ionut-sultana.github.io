@@ -1,0 +1,8 @@
+[
+  {"id": "clear", "tint": "#FFFFFF"},
+  {"id": "frosted", "tint": "#E8EEF4"},
+  {"id": "bamboo", "tint": "#E2C394"},
+  {"id": "pastel", "tint": "#FFC9B5"},
+  {"id": "wire", "tint": "#D9DEE3"},
+  {"id": "jar", "tint": "#CFEBD8"}
+]

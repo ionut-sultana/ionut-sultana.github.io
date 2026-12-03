@@ -1,0 +1,5 @@
+[
+  {"id": "fridge", "name": "Fridge", "firstLevel": 1, "lastLevel": 40, "zones": 8, "wallColor": "#EAF4FB", "shelfColor": "#FFFFFF", "counterColor": "#D9C7B0", "bayTop": 0.05, "bayFloors": [0.268, 0.48, 0.69, 0.91], "bayColumns": [[0.06, 0.48], [0.52, 0.94]], "ambience": "amb_fridge"},
+  {"id": "pantry", "name": "Pantry", "firstLevel": 41, "lastLevel": 80, "zones": 8, "wallColor": "#F3E6D3", "shelfColor": "#C89B6D", "counterColor": "#B98A5E", "bayTop": 0.04, "bayFloors": [0.25, 0.483, 0.707, 0.921], "bayColumns": [[0.06, 0.48], [0.52, 0.94]], "ambience": "amb_kitchen"},
+  {"id": "vanity", "name": "Vanity", "firstLevel": 81, "lastLevel": 120, "zones": 8, "wallColor": "#F7E9F1", "shelfColor": "#FFFFFF", "counterColor": "#E3CFE0", "bayTop": 0.09, "bayFloors": [0.295, 0.492, 0.685, 0.895], "bayColumns": [[0.075, 0.485], [0.515, 0.925]], "ambience": "amb_bathroom"}
+]

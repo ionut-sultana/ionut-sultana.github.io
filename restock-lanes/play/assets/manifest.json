@@ -1,0 +1,4814 @@
+{
+ "version": "7a344d57a276",
+ "generated": "2026-12-02T11:19:36.275Z",
+ "pxPerPoint": 2,
+ "notes": "Keys are the iOS asset names (ArtLibrary / SoundEngine). Paths are relative to this file. images[key]: w×h pixels; iOS point size = w/scale × h/scale. atlas: the iOS sprite atlas the picture lived in (null = plain imageset). sounds[key].files: every take, in take order (SoundEngine picks one at random, never the same twice in a row). Group boot = ui + room_fridge + sounds.",
+ "groups": {
+  "boot": [
+   "container_large_back",
+   "container_large_front",
+   "container_large_lid",
+   "container_medium_back",
+   "container_medium_front",
+   "container_medium_lid",
+   "drawer_divider",
+   "fx_drop",
+   "fx_glint",
+   "fx_grain",
+   "ui_band",
+   "ui_bundle",
+   "ui_button",
+   "ui_button_cap",
+   "ui_card_frame",
+   "ui_card_frame_gold",
+   "ui_coin",
+   "ui_counter_strip",
+   "ui_dish_empty",
+   "ui_double",
+   "ui_hand",
+   "ui_icon_camera",
+   "ui_icon_collection",
+   "ui_icon_endless",
+   "ui_icon_extradish",
+   "ui_icon_flame",
+   "ui_icon_gift",
+   "ui_icon_reshuffle",
+   "ui_icon_share",
+   "ui_icon_shop",
+   "ui_icon_skins",
+   "ui_icon_tongs",
+   "ui_icon_undo",
+   "ui_lock",
+   "ui_logo",
+   "ui_overlay_fragile",
+   "ui_overlay_ice",
+   "ui_overlay_multipack",
+   "ui_overlay_mystery",
+   "ui_panel",
+   "ui_plate",
+   "ui_shutter",
+   "ui_sparkle",
+   "ui_star",
+   "ui_star_empty",
+   "ui_tile",
+   "ui_toggle",
+   "ui_tray_slot",
+   "ui_trophy",
+   "ui_video",
+   "bg_fridge",
+   "door_fridge_left",
+   "door_fridge_right",
+   "drawer_fridge_front",
+   "drawer_fridge_interior",
+   "item_fridge_apple",
+   "item_fridge_apple_gold",
+   "item_fridge_berries",
+   "item_fridge_berries_gold",
+   "item_fridge_broccoli",
+   "item_fridge_broccoli_gold",
+   "item_fridge_butter",
+   "item_fridge_butter_gold",
+   "item_fridge_cake",
+   "item_fridge_cake_gold",
+   "item_fridge_can",
+   "item_fridge_can_gold",
+   "item_fridge_carrots",
+   "item_fridge_carrots_gold",
+   "item_fridge_cheese",
+   "item_fridge_cheese_gold",
+   "item_fridge_cucumber",
+   "item_fridge_cucumber_gold",
+   "item_fridge_eggs",
+   "item_fridge_eggs_gold",
+   "item_fridge_grapes",
+   "item_fridge_grapes_gold",
+   "item_fridge_ham",
+   "item_fridge_ham_gold",
+   "item_fridge_juice",
+   "item_fridge_juice_gold",
+   "item_fridge_lemon",
+   "item_fridge_lemon_gold",
+   "item_fridge_lettuce",
+   "item_fridge_lettuce_gold",
+   "item_fridge_milk",
+   "item_fridge_milk_gold",
+   "item_fridge_pickles",
+   "item_fridge_pickles_gold",
+   "item_fridge_sauce",
+   "item_fridge_sauce_gold",
+   "item_fridge_sausages",
+   "item_fridge_sausages_gold",
+   "item_fridge_smoothie",
+   "item_fridge_smoothie_gold",
+   "item_fridge_snack",
+   "item_fridge_snack_gold",
+   "item_fridge_tofu",
+   "item_fridge_tofu_gold",
+   "item_fridge_water",
+   "item_fridge_water_gold",
+   "item_fridge_yogurt",
+   "item_fridge_yogurt_gold",
+   "surface_fridge_riser",
+   "surface_fridge_worktop",
+   "vessel_berries_0",
+   "vessel_berries_1",
+   "vessel_berries_2",
+   "vessel_berries_3",
+   "vessel_butter_0",
+   "vessel_butter_1",
+   "vessel_butter_2",
+   "vessel_butter_3",
+   "vessel_can_0",
+   "vessel_can_1",
+   "vessel_can_2",
+   "vessel_can_3",
+   "vessel_cheese_0",
+   "vessel_cheese_1",
+   "vessel_cheese_2",
+   "vessel_cheese_3",
+   "vessel_eggs_0",
+   "vessel_eggs_1",
+   "vessel_eggs_2",
+   "vessel_eggs_3",
+   "vessel_juice_0",
+   "vessel_juice_1",
+   "vessel_juice_2",
+   "vessel_juice_3",
+   "vessel_lettuce_0",
+   "vessel_lettuce_1",
+   "vessel_lettuce_2",
+   "vessel_lettuce_3",
+   "vessel_milk_0",
+   "vessel_milk_1",
+   "vessel_milk_2",
+   "vessel_milk_3",
+   "vessel_sauce_0",
+   "vessel_sauce_1",
+   "vessel_sauce_2",
+   "vessel_sauce_3",
+   "vessel_snack_0",
+   "vessel_snack_1",
+   "vessel_snack_2",
+   "vessel_snack_3",
+   "vessel_water_0",
+   "vessel_water_1",
+   "vessel_water_2",
+   "vessel_water_3",
+   "vessel_yogurt_0",
+   "vessel_yogurt_1",
+   "vessel_yogurt_2",
+   "vessel_yogurt_3",
+   "sfx_bag_reveal",
+   "sfx_belt_full",
+   "sfx_blocked",
+   "sfx_booster_slot",
+   "sfx_booster_undo",
+   "sfx_box_open",
+   "sfx_card_reveal",
+   "sfx_coin_tick",
+   "sfx_complete_chime",
+   "sfx_container_arrive",
+   "sfx_door_open",
+   "sfx_fail",
+   "sfx_golden",
+   "sfx_ice_crack",
+   "sfx_lane_tick",
+   "sfx_lid_click",
+   "sfx_lineup_go",
+   "sfx_lineup_ready",
+   "sfx_pick_bag",
+   "sfx_pick_card",
+   "sfx_pick_glass",
+   "sfx_pick_metal",
+   "sfx_pick_plastic",
+   "sfx_pick_soft",
+   "sfx_place_bag",
+   "sfx_place_card",
+   "sfx_place_glass",
+   "sfx_place_metal",
+   "sfx_place_plastic",
+   "sfx_place_soft",
+   "sfx_pour_grains",
+   "sfx_pour_hard",
+   "sfx_pour_liquid",
+   "sfx_purchase",
+   "sfx_reel_stop",
+   "sfx_reshuffle",
+   "sfx_reward",
+   "sfx_rush_whoosh",
+   "sfx_shelf_slide",
+   "sfx_shutter_open",
+   "sfx_star_pop",
+   "sfx_tape_cut",
+   "sfx_tongs",
+   "sfx_tray_drop",
+   "sfx_wrap_tear",
+   "sting_level_complete",
+   "sting_room_complete",
+   "sting_streak_reward",
+   "sting_zone_complete",
+   "voice_all_stocked",
+   "voice_beautiful",
+   "voice_flawless",
+   "voice_just_right",
+   "voice_line_up",
+   "voice_lovely",
+   "voice_perfect",
+   "voice_restock_rush",
+   "voice_room_done",
+   "voice_so_neat",
+   "voice_so_satisfying",
+   "voice_tidy"
+  ],
+  "ui": [
+   "container_large_back",
+   "container_large_front",
+   "container_large_lid",
+   "container_medium_back",
+   "container_medium_front",
+   "container_medium_lid",
+   "drawer_divider",
+   "fx_drop",
+   "fx_glint",
+   "fx_grain",
+   "ui_band",
+   "ui_bundle",
+   "ui_button",
+   "ui_button_cap",
+   "ui_card_frame",
+   "ui_card_frame_gold",
+   "ui_coin",
+   "ui_counter_strip",
+   "ui_dish_empty",
+   "ui_double",
+   "ui_hand",
+   "ui_icon_camera",
+   "ui_icon_collection",
+   "ui_icon_endless",
+   "ui_icon_extradish",
+   "ui_icon_flame",
+   "ui_icon_gift",
+   "ui_icon_reshuffle",
+   "ui_icon_share",
+   "ui_icon_shop",
+   "ui_icon_skins",
+   "ui_icon_tongs",
+   "ui_icon_undo",
+   "ui_lock",
+   "ui_logo",
+   "ui_overlay_fragile",
+   "ui_overlay_ice",
+   "ui_overlay_multipack",
+   "ui_overlay_mystery",
+   "ui_panel",
+   "ui_plate",
+   "ui_shutter",
+   "ui_sparkle",
+   "ui_star",
+   "ui_star_empty",
+   "ui_tile",
+   "ui_toggle",
+   "ui_tray_slot",
+   "ui_trophy",
+   "ui_video"
+  ],
+  "sounds": [
+   "sfx_bag_reveal",
+   "sfx_belt_full",
+   "sfx_blocked",
+   "sfx_booster_slot",
+   "sfx_booster_undo",
+   "sfx_box_open",
+   "sfx_card_reveal",
+   "sfx_coin_tick",
+   "sfx_complete_chime",
+   "sfx_container_arrive",
+   "sfx_door_open",
+   "sfx_fail",
+   "sfx_golden",
+   "sfx_ice_crack",
+   "sfx_lane_tick",
+   "sfx_lid_click",
+   "sfx_lineup_go",
+   "sfx_lineup_ready",
+   "sfx_pick_bag",
+   "sfx_pick_card",
+   "sfx_pick_glass",
+   "sfx_pick_metal",
+   "sfx_pick_plastic",
+   "sfx_pick_soft",
+   "sfx_place_bag",
+   "sfx_place_card",
+   "sfx_place_glass",
+   "sfx_place_metal",
+   "sfx_place_plastic",
+   "sfx_place_soft",
+   "sfx_pour_grains",
+   "sfx_pour_hard",
+   "sfx_pour_liquid",
+   "sfx_purchase",
+   "sfx_reel_stop",
+   "sfx_reshuffle",
+   "sfx_reward",
+   "sfx_rush_whoosh",
+   "sfx_shelf_slide",
+   "sfx_shutter_open",
+   "sfx_star_pop",
+   "sfx_tape_cut",
+   "sfx_tongs",
+   "sfx_tray_drop",
+   "sfx_wrap_tear",
+   "sting_level_complete",
+   "sting_room_complete",
+   "sting_streak_reward",
+   "sting_zone_complete",
+   "voice_all_stocked",
+   "voice_beautiful",
+   "voice_flawless",
+   "voice_just_right",
+   "voice_line_up",
+   "voice_lovely",
+   "voice_perfect",
+   "voice_restock_rush",
+   "voice_room_done",
+   "voice_so_neat",
+   "voice_so_satisfying",
+   "voice_tidy"
+  ],
+  "room_fridge": [
+   "bg_fridge",
+   "door_fridge_left",
+   "door_fridge_right",
+   "drawer_fridge_front",
+   "drawer_fridge_interior",
+   "item_fridge_apple",
+   "item_fridge_apple_gold",
+   "item_fridge_berries",
+   "item_fridge_berries_gold",
+   "item_fridge_broccoli",
+   "item_fridge_broccoli_gold",
+   "item_fridge_butter",
+   "item_fridge_butter_gold",
+   "item_fridge_cake",
+   "item_fridge_cake_gold",
+   "item_fridge_can",
+   "item_fridge_can_gold",
+   "item_fridge_carrots",
+   "item_fridge_carrots_gold",
+   "item_fridge_cheese",
+   "item_fridge_cheese_gold",
+   "item_fridge_cucumber",
+   "item_fridge_cucumber_gold",
+   "item_fridge_eggs",
+   "item_fridge_eggs_gold",
+   "item_fridge_grapes",
+   "item_fridge_grapes_gold",
+   "item_fridge_ham",
+   "item_fridge_ham_gold",
+   "item_fridge_juice",
+   "item_fridge_juice_gold",
+   "item_fridge_lemon",
+   "item_fridge_lemon_gold",
+   "item_fridge_lettuce",
+   "item_fridge_lettuce_gold",
+   "item_fridge_milk",
+   "item_fridge_milk_gold",
+   "item_fridge_pickles",
+   "item_fridge_pickles_gold",
+   "item_fridge_sauce",
+   "item_fridge_sauce_gold",
+   "item_fridge_sausages",
+   "item_fridge_sausages_gold",
+   "item_fridge_smoothie",
+   "item_fridge_smoothie_gold",
+   "item_fridge_snack",
+   "item_fridge_snack_gold",
+   "item_fridge_tofu",
+   "item_fridge_tofu_gold",
+   "item_fridge_water",
+   "item_fridge_water_gold",
+   "item_fridge_yogurt",
+   "item_fridge_yogurt_gold",
+   "surface_fridge_riser",
+   "surface_fridge_worktop",
+   "vessel_berries_0",
+   "vessel_berries_1",
+   "vessel_berries_2",
+   "vessel_berries_3",
+   "vessel_butter_0",
+   "vessel_butter_1",
+   "vessel_butter_2",
+   "vessel_butter_3",
+   "vessel_can_0",
+   "vessel_can_1",
+   "vessel_can_2",
+   "vessel_can_3",
+   "vessel_cheese_0",
+   "vessel_cheese_1",
+   "vessel_cheese_2",
+   "vessel_cheese_3",
+   "vessel_eggs_0",
+   "vessel_eggs_1",
+   "vessel_eggs_2",
+   "vessel_eggs_3",
+   "vessel_juice_0",
+   "vessel_juice_1",
+   "vessel_juice_2",
+   "vessel_juice_3",
+   "vessel_lettuce_0",
+   "vessel_lettuce_1",
+   "vessel_lettuce_2",
+   "vessel_lettuce_3",
+   "vessel_milk_0",
+   "vessel_milk_1",
+   "vessel_milk_2",
+   "vessel_milk_3",
+   "vessel_sauce_0",
+   "vessel_sauce_1",
+   "vessel_sauce_2",
+   "vessel_sauce_3",
+   "vessel_snack_0",
+   "vessel_snack_1",
+   "vessel_snack_2",
+   "vessel_snack_3",
+   "vessel_water_0",
+   "vessel_water_1",
+   "vessel_water_2",
+   "vessel_water_3",
+   "vessel_yogurt_0",
+   "vessel_yogurt_1",
+   "vessel_yogurt_2",
+   "vessel_yogurt_3"
+  ],
+  "room_pantry": [
+   "bg_pantry",
+   "door_pantry_left",
+   "door_pantry_right",
+   "drawer_pantry_front",
+   "drawer_pantry_interior",
+   "item_pantry_bar",
+   "item_pantry_bar_gold",
+   "item_pantry_beans",
+   "item_pantry_beans_gold",
+   "item_pantry_biscuits",
+   "item_pantry_biscuits_gold",
+   "item_pantry_cereal",
+   "item_pantry_cereal_gold",
+   "item_pantry_cocoa",
+   "item_pantry_cocoa_gold",
+   "item_pantry_coffee",
+   "item_pantry_coffee_gold",
+   "item_pantry_crisps",
+   "item_pantry_crisps_gold",
+   "item_pantry_flour",
+   "item_pantry_flour_gold",
+   "item_pantry_honey",
+   "item_pantry_honey_gold",
+   "item_pantry_jam",
+   "item_pantry_jam_gold",
+   "item_pantry_ketchup",
+   "item_pantry_ketchup_gold",
+   "item_pantry_noodles",
+   "item_pantry_noodles_gold",
+   "item_pantry_nuts",
+   "item_pantry_nuts_gold",
+   "item_pantry_oats",
+   "item_pantry_oats_gold",
+   "item_pantry_oil",
+   "item_pantry_oil_gold",
+   "item_pantry_pasta",
+   "item_pantry_pasta_gold",
+   "item_pantry_peanutbutter",
+   "item_pantry_peanutbutter_gold",
+   "item_pantry_popcorn",
+   "item_pantry_popcorn_gold",
+   "item_pantry_pretzels",
+   "item_pantry_pretzels_gold",
+   "item_pantry_rice",
+   "item_pantry_rice_gold",
+   "item_pantry_salt",
+   "item_pantry_salt_gold",
+   "item_pantry_spice",
+   "item_pantry_spice_gold",
+   "item_pantry_sugar",
+   "item_pantry_sugar_gold",
+   "item_pantry_tea",
+   "item_pantry_tea_gold",
+   "surface_pantry_riser",
+   "surface_pantry_worktop",
+   "vessel_bar_0",
+   "vessel_bar_1",
+   "vessel_bar_2",
+   "vessel_bar_3",
+   "vessel_beans_0",
+   "vessel_beans_1",
+   "vessel_beans_2",
+   "vessel_beans_3",
+   "vessel_biscuits_0",
+   "vessel_biscuits_1",
+   "vessel_biscuits_2",
+   "vessel_biscuits_3",
+   "vessel_cereal_0",
+   "vessel_cereal_1",
+   "vessel_cereal_2",
+   "vessel_cereal_3",
+   "vessel_crisps_0",
+   "vessel_crisps_1",
+   "vessel_crisps_2",
+   "vessel_crisps_3",
+   "vessel_flour_0",
+   "vessel_flour_1",
+   "vessel_flour_2",
+   "vessel_flour_3",
+   "vessel_honey_0",
+   "vessel_honey_1",
+   "vessel_honey_2",
+   "vessel_honey_3",
+   "vessel_noodles_0",
+   "vessel_noodles_1",
+   "vessel_noodles_2",
+   "vessel_noodles_3",
+   "vessel_pasta_0",
+   "vessel_pasta_1",
+   "vessel_pasta_2",
+   "vessel_pasta_3",
+   "vessel_rice_0",
+   "vessel_rice_1",
+   "vessel_rice_2",
+   "vessel_rice_3",
+   "vessel_spice_0",
+   "vessel_spice_1",
+   "vessel_spice_2",
+   "vessel_spice_3",
+   "vessel_tea_0",
+   "vessel_tea_1",
+   "vessel_tea_2",
+   "vessel_tea_3"
+  ],
+  "room_vanity": [
+   "bg_vanity",
+   "door_vanity_left",
+   "door_vanity_right",
+   "drawer_vanity_front",
+   "drawer_vanity_interior",
+   "item_vanity_bathbomb",
+   "item_vanity_bathbomb_gold",
+   "item_vanity_bathsalts",
+   "item_vanity_bathsalts_gold",
+   "item_vanity_brush",
+   "item_vanity_brush_gold",
+   "item_vanity_comb",
+   "item_vanity_comb_gold",
+   "item_vanity_compact",
+   "item_vanity_compact_gold",
+   "item_vanity_cottonbuds",
+   "item_vanity_cottonbuds_gold",
+   "item_vanity_cottonpads",
+   "item_vanity_cottonpads_gold",
+   "item_vanity_creamjar",
+   "item_vanity_creamjar_gold",
+   "item_vanity_deodorant",
+   "item_vanity_deodorant_gold",
+   "item_vanity_duck",
+   "item_vanity_duck_gold",
+   "item_vanity_facemask",
+   "item_vanity_facemask_gold",
+   "item_vanity_hairclip",
+   "item_vanity_hairclip_gold",
+   "item_vanity_lipstick",
+   "item_vanity_lipstick_gold",
+   "item_vanity_lotion",
+   "item_vanity_lotion_gold",
+   "item_vanity_palette",
+   "item_vanity_palette_gold",
+   "item_vanity_perfume",
+   "item_vanity_perfume_gold",
+   "item_vanity_polish",
+   "item_vanity_polish_gold",
+   "item_vanity_scrunchie",
+   "item_vanity_scrunchie_gold",
+   "item_vanity_serum",
+   "item_vanity_serum_gold",
+   "item_vanity_shampoo",
+   "item_vanity_shampoo_gold",
+   "item_vanity_soap",
+   "item_vanity_soap_gold",
+   "item_vanity_sponge",
+   "item_vanity_sponge_gold",
+   "item_vanity_toothbrush",
+   "item_vanity_toothbrush_gold",
+   "item_vanity_toothpaste",
+   "item_vanity_toothpaste_gold",
+   "surface_vanity_riser",
+   "surface_vanity_worktop",
+   "vessel_bathbomb_0",
+   "vessel_bathbomb_1",
+   "vessel_bathbomb_2",
+   "vessel_bathbomb_3",
+   "vessel_brush_0",
+   "vessel_brush_1",
+   "vessel_brush_2",
+   "vessel_brush_3",
+   "vessel_cottonpads_0",
+   "vessel_cottonpads_1",
+   "vessel_cottonpads_2",
+   "vessel_cottonpads_3",
+   "vessel_facemask_0",
+   "vessel_facemask_1",
+   "vessel_facemask_2",
+   "vessel_facemask_3",
+   "vessel_hairclip_0",
+   "vessel_hairclip_1",
+   "vessel_hairclip_2",
+   "vessel_hairclip_3",
+   "vessel_lipstick_0",
+   "vessel_lipstick_1",
+   "vessel_lipstick_2",
+   "vessel_lipstick_3",
+   "vessel_lotion_0",
+   "vessel_lotion_1",
+   "vessel_lotion_2",
+   "vessel_lotion_3",
+   "vessel_perfume_0",
+   "vessel_perfume_1",
+   "vessel_perfume_2",
+   "vessel_perfume_3",
+   "vessel_polish_0",
+   "vessel_polish_1",
+   "vessel_polish_2",
+   "vessel_polish_3",
+   "vessel_shampoo_0",
+   "vessel_shampoo_1",
+   "vessel_shampoo_2",
+   "vessel_shampoo_3",
+   "vessel_soap_0",
+   "vessel_soap_1",
+   "vessel_soap_2",
+   "vessel_soap_3",
+   "vessel_sponge_0",
+   "vessel_sponge_1",
+   "vessel_sponge_2",
+   "vessel_sponge_3"
+  ],
+  "music": [
+   "music_lofi"
+  ],
+  "skins": [
+   "container_bamboo_large_back",
+   "container_bamboo_large_front",
+   "container_bamboo_large_lid",
+   "container_bamboo_medium_back",
+   "container_bamboo_medium_front",
+   "container_bamboo_medium_lid",
+   "container_bamboo_small_back",
+   "container_bamboo_small_front",
+   "container_bamboo_small_lid",
+   "container_frosted_large_back",
+   "container_frosted_large_front",
+   "container_frosted_large_lid",
+   "container_frosted_medium_back",
+   "container_frosted_medium_front",
+   "container_frosted_medium_lid",
+   "container_frosted_small_back",
+   "container_frosted_small_front",
+   "container_frosted_small_lid",
+   "container_jar_large_back",
+   "container_jar_large_front",
+   "container_jar_large_lid",
+   "container_jar_medium_back",
+   "container_jar_medium_front",
+   "container_jar_medium_lid",
+   "container_jar_small_back",
+   "container_jar_small_front",
+   "container_jar_small_lid",
+   "container_pastel_large_back",
+   "container_pastel_large_front",
+   "container_pastel_large_lid",
+   "container_pastel_medium_back",
+   "container_pastel_medium_front",
+   "container_pastel_medium_lid",
+   "container_pastel_small_back",
+   "container_pastel_small_front",
+   "container_pastel_small_lid",
+   "container_small_back",
+   "container_small_front",
+   "container_small_lid",
+   "container_wire_large_back",
+   "container_wire_large_front",
+   "container_wire_large_lid",
+   "container_wire_medium_back",
+   "container_wire_medium_front",
+   "container_wire_medium_lid",
+   "container_wire_small_back",
+   "container_wire_small_front",
+   "container_wire_small_lid"
+  ],
+  "extra": [
+   "bg_share",
+   "ui_coins_large",
+   "ui_coins_medium",
+   "ui_coins_small",
+   "ui_noads",
+   "amb_bathroom",
+   "amb_fridge",
+   "amb_kitchen",
+   "sfx_booster_helper"
+  ]
+ },
+ "groupBytes": {
+  "boot": 2848925,
+  "ui": 529892,
+  "sounds": 799293,
+  "room_fridge": 1519740,
+  "room_pantry": 1555602,
+  "room_vanity": 1782604,
+  "music": 4258428,
+  "skins": 625744,
+  "extra": 1108059
+ },
+ "images": {
+  "bg_fridge": {
+   "file": "img/bg_fridge.webp",
+   "w": 860,
+   "h": 1290,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 19164
+  },
+  "bg_pantry": {
+   "file": "img/bg_pantry.webp",
+   "w": 860,
+   "h": 1290,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 28856
+  },
+  "bg_share": {
+   "file": "img/bg_share.webp",
+   "w": 860,
+   "h": 1864,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 8214
+  },
+  "bg_vanity": {
+   "file": "img/bg_vanity.webp",
+   "w": 860,
+   "h": 1290,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 15846
+  },
+  "container_bamboo_large_back": {
+   "file": "img/container_bamboo_large_back.webp",
+   "w": 320,
+   "h": 160,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 5788
+  },
+  "container_bamboo_large_front": {
+   "file": "img/container_bamboo_large_front.webp",
+   "w": 320,
+   "h": 164,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 16034
+  },
+  "container_bamboo_large_lid": {
+   "file": "img/container_bamboo_large_lid.webp",
+   "w": 320,
+   "h": 54,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 5520
+  },
+  "container_bamboo_medium_back": {
+   "file": "img/container_bamboo_medium_back.webp",
+   "w": 320,
+   "h": 198,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 6700
+  },
+  "container_bamboo_medium_front": {
+   "file": "img/container_bamboo_medium_front.webp",
+   "w": 320,
+   "h": 212,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 19152
+  },
+  "container_bamboo_medium_lid": {
+   "file": "img/container_bamboo_medium_lid.webp",
+   "w": 320,
+   "h": 74,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 7382
+  },
+  "container_bamboo_small_back": {
+   "file": "img/container_bamboo_small_back.webp",
+   "w": 318,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 9500
+  },
+  "container_bamboo_small_front": {
+   "file": "img/container_bamboo_small_front.webp",
+   "w": 310,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 26872
+  },
+  "container_bamboo_small_lid": {
+   "file": "img/container_bamboo_small_lid.webp",
+   "w": 320,
+   "h": 102,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 7944
+  },
+  "container_frosted_large_back": {
+   "file": "img/container_frosted_large_back.webp",
+   "w": 320,
+   "h": 174,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 10642
+  },
+  "container_frosted_large_front": {
+   "file": "img/container_frosted_large_front.webp",
+   "w": 320,
+   "h": 188,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 20318
+  },
+  "container_frosted_large_lid": {
+   "file": "img/container_frosted_large_lid.webp",
+   "w": 320,
+   "h": 72,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 7178
+  },
+  "container_frosted_medium_back": {
+   "file": "img/container_frosted_medium_back.webp",
+   "w": 320,
+   "h": 226,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 13334
+  },
+  "container_frosted_medium_front": {
+   "file": "img/container_frosted_medium_front.webp",
+   "w": 320,
+   "h": 240,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 24370
+  },
+  "container_frosted_medium_lid": {
+   "file": "img/container_frosted_medium_lid.webp",
+   "w": 320,
+   "h": 96,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 8240
+  },
+  "container_frosted_small_back": {
+   "file": "img/container_frosted_small_back.webp",
+   "w": 308,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 13536
+  },
+  "container_frosted_small_front": {
+   "file": "img/container_frosted_small_front.webp",
+   "w": 290,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 26656
+  },
+  "container_frosted_small_lid": {
+   "file": "img/container_frosted_small_lid.webp",
+   "w": 320,
+   "h": 120,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 9404
+  },
+  "container_jar_large_back": {
+   "file": "img/container_jar_large_back.webp",
+   "w": 320,
+   "h": 156,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 5320
+  },
+  "container_jar_large_front": {
+   "file": "img/container_jar_large_front.webp",
+   "w": 320,
+   "h": 162,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 10256
+  },
+  "container_jar_large_lid": {
+   "file": "img/container_jar_large_lid.webp",
+   "w": 320,
+   "h": 54,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 5306
+  },
+  "container_jar_medium_back": {
+   "file": "img/container_jar_medium_back.webp",
+   "w": 320,
+   "h": 186,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 6672
+  },
+  "container_jar_medium_front": {
+   "file": "img/container_jar_medium_front.webp",
+   "w": 320,
+   "h": 194,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 12982
+  },
+  "container_jar_medium_lid": {
+   "file": "img/container_jar_medium_lid.webp",
+   "w": 320,
+   "h": 70,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 6386
+  },
+  "container_jar_small_back": {
+   "file": "img/container_jar_small_back.webp",
+   "w": 320,
+   "h": 318,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 8750
+  },
+  "container_jar_small_front": {
+   "file": "img/container_jar_small_front.webp",
+   "w": 320,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 16948
+  },
+  "container_jar_small_lid": {
+   "file": "img/container_jar_small_lid.webp",
+   "w": 320,
+   "h": 98,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 8342
+  },
+  "container_large_back": {
+   "file": "img/container_large_back.webp",
+   "w": 320,
+   "h": 164,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 3978
+  },
+  "container_large_front": {
+   "file": "img/container_large_front.webp",
+   "w": 320,
+   "h": 162,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 7590
+  },
+  "container_large_lid": {
+   "file": "img/container_large_lid.webp",
+   "w": 320,
+   "h": 44,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 2516
+  },
+  "container_medium_back": {
+   "file": "img/container_medium_back.webp",
+   "w": 320,
+   "h": 200,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 4592
+  },
+  "container_medium_front": {
+   "file": "img/container_medium_front.webp",
+   "w": 320,
+   "h": 202,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 9606
+  },
+  "container_medium_lid": {
+   "file": "img/container_medium_lid.webp",
+   "w": 320,
+   "h": 56,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 3712
+  },
+  "container_pastel_large_back": {
+   "file": "img/container_pastel_large_back.webp",
+   "w": 320,
+   "h": 134,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 4296
+  },
+  "container_pastel_large_front": {
+   "file": "img/container_pastel_large_front.webp",
+   "w": 320,
+   "h": 152,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 15094
+  },
+  "container_pastel_large_lid": {
+   "file": "img/container_pastel_large_lid.webp",
+   "w": 320,
+   "h": 48,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 4248
+  },
+  "container_pastel_medium_back": {
+   "file": "img/container_pastel_medium_back.webp",
+   "w": 320,
+   "h": 182,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 5362
+  },
+  "container_pastel_medium_front": {
+   "file": "img/container_pastel_medium_front.webp",
+   "w": 320,
+   "h": 200,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 18558
+  },
+  "container_pastel_medium_lid": {
+   "file": "img/container_pastel_medium_lid.webp",
+   "w": 320,
+   "h": 66,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 4594
+  },
+  "container_pastel_small_back": {
+   "file": "img/container_pastel_small_back.webp",
+   "w": 320,
+   "h": 314,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 8630
+  },
+  "container_pastel_small_front": {
+   "file": "img/container_pastel_small_front.webp",
+   "w": 312,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 25404
+  },
+  "container_pastel_small_lid": {
+   "file": "img/container_pastel_small_lid.webp",
+   "w": 320,
+   "h": 98,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 6124
+  },
+  "container_small_back": {
+   "file": "img/container_small_back.webp",
+   "w": 318,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 6358
+  },
+  "container_small_front": {
+   "file": "img/container_small_front.webp",
+   "w": 320,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 15296
+  },
+  "container_small_lid": {
+   "file": "img/container_small_lid.webp",
+   "w": 320,
+   "h": 90,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 4460
+  },
+  "container_wire_large_back": {
+   "file": "img/container_wire_large_back.webp",
+   "w": 320,
+   "h": 128,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 21008
+  },
+  "container_wire_large_front": {
+   "file": "img/container_wire_large_front.webp",
+   "w": 320,
+   "h": 142,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 20634
+  },
+  "container_wire_large_lid": {
+   "file": "img/container_wire_large_lid.webp",
+   "w": 320,
+   "h": 56,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 6762
+  },
+  "container_wire_medium_back": {
+   "file": "img/container_wire_medium_back.webp",
+   "w": 320,
+   "h": 168,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 23078
+  },
+  "container_wire_medium_front": {
+   "file": "img/container_wire_medium_front.webp",
+   "w": 320,
+   "h": 184,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 24520
+  },
+  "container_wire_medium_lid": {
+   "file": "img/container_wire_medium_lid.webp",
+   "w": 320,
+   "h": 76,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 8798
+  },
+  "container_wire_small_back": {
+   "file": "img/container_wire_small_back.webp",
+   "w": 320,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 36408
+  },
+  "container_wire_small_front": {
+   "file": "img/container_wire_small_front.webp",
+   "w": 312,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 35200
+  },
+  "container_wire_small_lid": {
+   "file": "img/container_wire_small_lid.webp",
+   "w": 320,
+   "h": 106,
+   "scale": 2,
+   "atlas": "Containers",
+   "bytes": 11380
+  },
+  "door_fridge_left": {
+   "file": "img/door_fridge_left.webp",
+   "w": 334,
+   "h": 1000,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 23710
+  },
+  "door_fridge_right": {
+   "file": "img/door_fridge_right.webp",
+   "w": 334,
+   "h": 1000,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 19534
+  },
+  "door_pantry_left": {
+   "file": "img/door_pantry_left.webp",
+   "w": 336,
+   "h": 1000,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 14282
+  },
+  "door_pantry_right": {
+   "file": "img/door_pantry_right.webp",
+   "w": 334,
+   "h": 1000,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 13668
+  },
+  "door_vanity_left": {
+   "file": "img/door_vanity_left.webp",
+   "w": 332,
+   "h": 1000,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 19022
+  },
+  "door_vanity_right": {
+   "file": "img/door_vanity_right.webp",
+   "w": 334,
+   "h": 1000,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 20470
+  },
+  "drawer_divider": {
+   "file": "img/drawer_divider.webp",
+   "w": 96,
+   "h": 600,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12994
+  },
+  "drawer_fridge_front": {
+   "file": "img/drawer_fridge_front.webp",
+   "w": 860,
+   "h": 162,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 10644
+  },
+  "drawer_fridge_interior": {
+   "file": "img/drawer_fridge_interior.webp",
+   "w": 860,
+   "h": 574,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 65542
+  },
+  "drawer_pantry_front": {
+   "file": "img/drawer_pantry_front.webp",
+   "w": 860,
+   "h": 162,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 5486
+  },
+  "drawer_pantry_interior": {
+   "file": "img/drawer_pantry_interior.webp",
+   "w": 860,
+   "h": 574,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 86858
+  },
+  "drawer_vanity_front": {
+   "file": "img/drawer_vanity_front.webp",
+   "w": 860,
+   "h": 158,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 6154
+  },
+  "drawer_vanity_interior": {
+   "file": "img/drawer_vanity_interior.webp",
+   "w": 860,
+   "h": 574,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 68194
+  },
+  "fx_drop": {
+   "file": "img/fx_drop.webp",
+   "w": 46,
+   "h": 64,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 2088
+  },
+  "fx_glint": {
+   "file": "img/fx_glint.webp",
+   "w": 64,
+   "h": 64,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 1922
+  },
+  "fx_grain": {
+   "file": "img/fx_grain.webp",
+   "w": 50,
+   "h": 64,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 1956
+  },
+  "item_fridge_apple": {
+   "file": "img/item_fridge_apple.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8946
+  },
+  "item_fridge_apple_gold": {
+   "file": "img/item_fridge_apple_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9210
+  },
+  "item_fridge_berries": {
+   "file": "img/item_fridge_berries.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9000
+  },
+  "item_fridge_berries_gold": {
+   "file": "img/item_fridge_berries_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11332
+  },
+  "item_fridge_broccoli": {
+   "file": "img/item_fridge_broccoli.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10304
+  },
+  "item_fridge_broccoli_gold": {
+   "file": "img/item_fridge_broccoli_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9834
+  },
+  "item_fridge_butter": {
+   "file": "img/item_fridge_butter.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 4024
+  },
+  "item_fridge_butter_gold": {
+   "file": "img/item_fridge_butter_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5686
+  },
+  "item_fridge_cake": {
+   "file": "img/item_fridge_cake.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9666
+  },
+  "item_fridge_cake_gold": {
+   "file": "img/item_fridge_cake_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11620
+  },
+  "item_fridge_can": {
+   "file": "img/item_fridge_can.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6680
+  },
+  "item_fridge_can_gold": {
+   "file": "img/item_fridge_can_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8694
+  },
+  "item_fridge_carrots": {
+   "file": "img/item_fridge_carrots.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11068
+  },
+  "item_fridge_carrots_gold": {
+   "file": "img/item_fridge_carrots_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11934
+  },
+  "item_fridge_cheese": {
+   "file": "img/item_fridge_cheese.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7712
+  },
+  "item_fridge_cheese_gold": {
+   "file": "img/item_fridge_cheese_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8628
+  },
+  "item_fridge_cucumber": {
+   "file": "img/item_fridge_cucumber.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9180
+  },
+  "item_fridge_cucumber_gold": {
+   "file": "img/item_fridge_cucumber_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9436
+  },
+  "item_fridge_eggs": {
+   "file": "img/item_fridge_eggs.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7708
+  },
+  "item_fridge_eggs_gold": {
+   "file": "img/item_fridge_eggs_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10088
+  },
+  "item_fridge_grapes": {
+   "file": "img/item_fridge_grapes.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10062
+  },
+  "item_fridge_grapes_gold": {
+   "file": "img/item_fridge_grapes_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10764
+  },
+  "item_fridge_ham": {
+   "file": "img/item_fridge_ham.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8404
+  },
+  "item_fridge_ham_gold": {
+   "file": "img/item_fridge_ham_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9516
+  },
+  "item_fridge_juice": {
+   "file": "img/item_fridge_juice.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6128
+  },
+  "item_fridge_juice_gold": {
+   "file": "img/item_fridge_juice_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7648
+  },
+  "item_fridge_lemon": {
+   "file": "img/item_fridge_lemon.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9108
+  },
+  "item_fridge_lemon_gold": {
+   "file": "img/item_fridge_lemon_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9110
+  },
+  "item_fridge_lettuce": {
+   "file": "img/item_fridge_lettuce.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10826
+  },
+  "item_fridge_lettuce_gold": {
+   "file": "img/item_fridge_lettuce_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 12818
+  },
+  "item_fridge_milk": {
+   "file": "img/item_fridge_milk.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 4796
+  },
+  "item_fridge_milk_gold": {
+   "file": "img/item_fridge_milk_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7808
+  },
+  "item_fridge_pickles": {
+   "file": "img/item_fridge_pickles.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9144
+  },
+  "item_fridge_pickles_gold": {
+   "file": "img/item_fridge_pickles_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10412
+  },
+  "item_fridge_sauce": {
+   "file": "img/item_fridge_sauce.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9054
+  },
+  "item_fridge_sauce_gold": {
+   "file": "img/item_fridge_sauce_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9594
+  },
+  "item_fridge_sausages": {
+   "file": "img/item_fridge_sausages.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8462
+  },
+  "item_fridge_sausages_gold": {
+   "file": "img/item_fridge_sausages_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8566
+  },
+  "item_fridge_smoothie": {
+   "file": "img/item_fridge_smoothie.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6688
+  },
+  "item_fridge_smoothie_gold": {
+   "file": "img/item_fridge_smoothie_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7278
+  },
+  "item_fridge_snack": {
+   "file": "img/item_fridge_snack.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9206
+  },
+  "item_fridge_snack_gold": {
+   "file": "img/item_fridge_snack_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11952
+  },
+  "item_fridge_tofu": {
+   "file": "img/item_fridge_tofu.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6486
+  },
+  "item_fridge_tofu_gold": {
+   "file": "img/item_fridge_tofu_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7674
+  },
+  "item_fridge_water": {
+   "file": "img/item_fridge_water.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6658
+  },
+  "item_fridge_water_gold": {
+   "file": "img/item_fridge_water_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7938
+  },
+  "item_fridge_yogurt": {
+   "file": "img/item_fridge_yogurt.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8096
+  },
+  "item_fridge_yogurt_gold": {
+   "file": "img/item_fridge_yogurt_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10652
+  },
+  "item_pantry_bar": {
+   "file": "img/item_pantry_bar.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7100
+  },
+  "item_pantry_bar_gold": {
+   "file": "img/item_pantry_bar_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7748
+  },
+  "item_pantry_beans": {
+   "file": "img/item_pantry_beans.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9304
+  },
+  "item_pantry_beans_gold": {
+   "file": "img/item_pantry_beans_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10364
+  },
+  "item_pantry_biscuits": {
+   "file": "img/item_pantry_biscuits.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 4390
+  },
+  "item_pantry_biscuits_gold": {
+   "file": "img/item_pantry_biscuits_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5410
+  },
+  "item_pantry_cereal": {
+   "file": "img/item_pantry_cereal.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5002
+  },
+  "item_pantry_cereal_gold": {
+   "file": "img/item_pantry_cereal_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7542
+  },
+  "item_pantry_cocoa": {
+   "file": "img/item_pantry_cocoa.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8404
+  },
+  "item_pantry_cocoa_gold": {
+   "file": "img/item_pantry_cocoa_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10424
+  },
+  "item_pantry_coffee": {
+   "file": "img/item_pantry_coffee.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8002
+  },
+  "item_pantry_coffee_gold": {
+   "file": "img/item_pantry_coffee_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9904
+  },
+  "item_pantry_crisps": {
+   "file": "img/item_pantry_crisps.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10306
+  },
+  "item_pantry_crisps_gold": {
+   "file": "img/item_pantry_crisps_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11560
+  },
+  "item_pantry_flour": {
+   "file": "img/item_pantry_flour.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8744
+  },
+  "item_pantry_flour_gold": {
+   "file": "img/item_pantry_flour_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9446
+  },
+  "item_pantry_honey": {
+   "file": "img/item_pantry_honey.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10780
+  },
+  "item_pantry_honey_gold": {
+   "file": "img/item_pantry_honey_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11220
+  },
+  "item_pantry_jam": {
+   "file": "img/item_pantry_jam.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10904
+  },
+  "item_pantry_jam_gold": {
+   "file": "img/item_pantry_jam_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11432
+  },
+  "item_pantry_ketchup": {
+   "file": "img/item_pantry_ketchup.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7938
+  },
+  "item_pantry_ketchup_gold": {
+   "file": "img/item_pantry_ketchup_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8728
+  },
+  "item_pantry_noodles": {
+   "file": "img/item_pantry_noodles.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9154
+  },
+  "item_pantry_noodles_gold": {
+   "file": "img/item_pantry_noodles_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10136
+  },
+  "item_pantry_nuts": {
+   "file": "img/item_pantry_nuts.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 12120
+  },
+  "item_pantry_nuts_gold": {
+   "file": "img/item_pantry_nuts_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 13236
+  },
+  "item_pantry_oats": {
+   "file": "img/item_pantry_oats.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7824
+  },
+  "item_pantry_oats_gold": {
+   "file": "img/item_pantry_oats_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9760
+  },
+  "item_pantry_oil": {
+   "file": "img/item_pantry_oil.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5940
+  },
+  "item_pantry_oil_gold": {
+   "file": "img/item_pantry_oil_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6312
+  },
+  "item_pantry_pasta": {
+   "file": "img/item_pantry_pasta.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8620
+  },
+  "item_pantry_pasta_gold": {
+   "file": "img/item_pantry_pasta_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 12506
+  },
+  "item_pantry_peanutbutter": {
+   "file": "img/item_pantry_peanutbutter.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8474
+  },
+  "item_pantry_peanutbutter_gold": {
+   "file": "img/item_pantry_peanutbutter_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10072
+  },
+  "item_pantry_popcorn": {
+   "file": "img/item_pantry_popcorn.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9658
+  },
+  "item_pantry_popcorn_gold": {
+   "file": "img/item_pantry_popcorn_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11014
+  },
+  "item_pantry_pretzels": {
+   "file": "img/item_pantry_pretzels.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11970
+  },
+  "item_pantry_pretzels_gold": {
+   "file": "img/item_pantry_pretzels_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 14002
+  },
+  "item_pantry_rice": {
+   "file": "img/item_pantry_rice.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6952
+  },
+  "item_pantry_rice_gold": {
+   "file": "img/item_pantry_rice_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11082
+  },
+  "item_pantry_salt": {
+   "file": "img/item_pantry_salt.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7660
+  },
+  "item_pantry_salt_gold": {
+   "file": "img/item_pantry_salt_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9018
+  },
+  "item_pantry_spice": {
+   "file": "img/item_pantry_spice.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9546
+  },
+  "item_pantry_spice_gold": {
+   "file": "img/item_pantry_spice_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10068
+  },
+  "item_pantry_sugar": {
+   "file": "img/item_pantry_sugar.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7224
+  },
+  "item_pantry_sugar_gold": {
+   "file": "img/item_pantry_sugar_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9036
+  },
+  "item_pantry_tea": {
+   "file": "img/item_pantry_tea.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6986
+  },
+  "item_pantry_tea_gold": {
+   "file": "img/item_pantry_tea_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7982
+  },
+  "item_vanity_bathbomb": {
+   "file": "img/item_vanity_bathbomb.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11100
+  },
+  "item_vanity_bathbomb_gold": {
+   "file": "img/item_vanity_bathbomb_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10668
+  },
+  "item_vanity_bathsalts": {
+   "file": "img/item_vanity_bathsalts.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10566
+  },
+  "item_vanity_bathsalts_gold": {
+   "file": "img/item_vanity_bathsalts_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 12242
+  },
+  "item_vanity_brush": {
+   "file": "img/item_vanity_brush.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5218
+  },
+  "item_vanity_brush_gold": {
+   "file": "img/item_vanity_brush_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6602
+  },
+  "item_vanity_comb": {
+   "file": "img/item_vanity_comb.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 12824
+  },
+  "item_vanity_comb_gold": {
+   "file": "img/item_vanity_comb_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 11474
+  },
+  "item_vanity_compact": {
+   "file": "img/item_vanity_compact.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9752
+  },
+  "item_vanity_compact_gold": {
+   "file": "img/item_vanity_compact_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10062
+  },
+  "item_vanity_cottonbuds": {
+   "file": "img/item_vanity_cottonbuds.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8222
+  },
+  "item_vanity_cottonbuds_gold": {
+   "file": "img/item_vanity_cottonbuds_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10576
+  },
+  "item_vanity_cottonpads": {
+   "file": "img/item_vanity_cottonpads.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8276
+  },
+  "item_vanity_cottonpads_gold": {
+   "file": "img/item_vanity_cottonpads_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9966
+  },
+  "item_vanity_creamjar": {
+   "file": "img/item_vanity_creamjar.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8308
+  },
+  "item_vanity_creamjar_gold": {
+   "file": "img/item_vanity_creamjar_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9888
+  },
+  "item_vanity_deodorant": {
+   "file": "img/item_vanity_deodorant.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6862
+  },
+  "item_vanity_deodorant_gold": {
+   "file": "img/item_vanity_deodorant_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7520
+  },
+  "item_vanity_duck": {
+   "file": "img/item_vanity_duck.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9870
+  },
+  "item_vanity_duck_gold": {
+   "file": "img/item_vanity_duck_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9834
+  },
+  "item_vanity_facemask": {
+   "file": "img/item_vanity_facemask.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6978
+  },
+  "item_vanity_facemask_gold": {
+   "file": "img/item_vanity_facemask_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8452
+  },
+  "item_vanity_hairclip": {
+   "file": "img/item_vanity_hairclip.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9158
+  },
+  "item_vanity_hairclip_gold": {
+   "file": "img/item_vanity_hairclip_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10144
+  },
+  "item_vanity_lipstick": {
+   "file": "img/item_vanity_lipstick.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5102
+  },
+  "item_vanity_lipstick_gold": {
+   "file": "img/item_vanity_lipstick_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5720
+  },
+  "item_vanity_lotion": {
+   "file": "img/item_vanity_lotion.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5554
+  },
+  "item_vanity_lotion_gold": {
+   "file": "img/item_vanity_lotion_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7008
+  },
+  "item_vanity_palette": {
+   "file": "img/item_vanity_palette.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8760
+  },
+  "item_vanity_palette_gold": {
+   "file": "img/item_vanity_palette_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10558
+  },
+  "item_vanity_perfume": {
+   "file": "img/item_vanity_perfume.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7512
+  },
+  "item_vanity_perfume_gold": {
+   "file": "img/item_vanity_perfume_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8362
+  },
+  "item_vanity_polish": {
+   "file": "img/item_vanity_polish.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5246
+  },
+  "item_vanity_polish_gold": {
+   "file": "img/item_vanity_polish_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6618
+  },
+  "item_vanity_scrunchie": {
+   "file": "img/item_vanity_scrunchie.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9966
+  },
+  "item_vanity_scrunchie_gold": {
+   "file": "img/item_vanity_scrunchie_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10934
+  },
+  "item_vanity_serum": {
+   "file": "img/item_vanity_serum.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6138
+  },
+  "item_vanity_serum_gold": {
+   "file": "img/item_vanity_serum_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6230
+  },
+  "item_vanity_shampoo": {
+   "file": "img/item_vanity_shampoo.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6206
+  },
+  "item_vanity_shampoo_gold": {
+   "file": "img/item_vanity_shampoo_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7238
+  },
+  "item_vanity_soap": {
+   "file": "img/item_vanity_soap.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 7900
+  },
+  "item_vanity_soap_gold": {
+   "file": "img/item_vanity_soap_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 9334
+  },
+  "item_vanity_sponge": {
+   "file": "img/item_vanity_sponge.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8028
+  },
+  "item_vanity_sponge_gold": {
+   "file": "img/item_vanity_sponge_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8478
+  },
+  "item_vanity_toothbrush": {
+   "file": "img/item_vanity_toothbrush.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 5996
+  },
+  "item_vanity_toothbrush_gold": {
+   "file": "img/item_vanity_toothbrush_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6606
+  },
+  "item_vanity_toothpaste": {
+   "file": "img/item_vanity_toothpaste.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 6586
+  },
+  "item_vanity_toothpaste_gold": {
+   "file": "img/item_vanity_toothpaste_gold.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 8356
+  },
+  "surface_fridge_riser": {
+   "file": "img/surface_fridge_riser.webp",
+   "w": 860,
+   "h": 136,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 9756
+  },
+  "surface_fridge_worktop": {
+   "file": "img/surface_fridge_worktop.webp",
+   "w": 860,
+   "h": 138,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 11960
+  },
+  "surface_pantry_riser": {
+   "file": "img/surface_pantry_riser.webp",
+   "w": 860,
+   "h": 134,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 8774
+  },
+  "surface_pantry_worktop": {
+   "file": "img/surface_pantry_worktop.webp",
+   "w": 860,
+   "h": 138,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 10734
+  },
+  "surface_vanity_riser": {
+   "file": "img/surface_vanity_riser.webp",
+   "w": 860,
+   "h": 136,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 8576
+  },
+  "surface_vanity_worktop": {
+   "file": "img/surface_vanity_worktop.webp",
+   "w": 860,
+   "h": 132,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 20800
+  },
+  "ui_band": {
+   "file": "img/ui_band.webp",
+   "w": 860,
+   "h": 132,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 18346
+  },
+  "ui_bundle": {
+   "file": "img/ui_bundle.webp",
+   "w": 240,
+   "h": 236,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 12812
+  },
+  "ui_button": {
+   "file": "img/ui_button.webp",
+   "w": 240,
+   "h": 124,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 8398
+  },
+  "ui_button_cap": {
+   "file": "img/ui_button_cap.webp",
+   "w": 140,
+   "h": 160,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 5708
+  },
+  "ui_card_frame": {
+   "file": "img/ui_card_frame.webp",
+   "w": 308,
+   "h": 600,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 19976
+  },
+  "ui_card_frame_gold": {
+   "file": "img/ui_card_frame_gold.webp",
+   "w": 308,
+   "h": 600,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 23798
+  },
+  "ui_coin": {
+   "file": "img/ui_coin.webp",
+   "w": 214,
+   "h": 240,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 14790
+  },
+  "ui_coins_large": {
+   "file": "img/ui_coins_large.webp",
+   "w": 240,
+   "h": 214,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 10674
+  },
+  "ui_coins_medium": {
+   "file": "img/ui_coins_medium.webp",
+   "w": 230,
+   "h": 240,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 11894
+  },
+  "ui_coins_small": {
+   "file": "img/ui_coins_small.webp",
+   "w": 176,
+   "h": 240,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 7802
+  },
+  "ui_counter_strip": {
+   "file": "img/ui_counter_strip.webp",
+   "w": 860,
+   "h": 90,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 10538
+  },
+  "ui_dish_empty": {
+   "file": "img/ui_dish_empty.webp",
+   "w": 224,
+   "h": 240,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 9336
+  },
+  "ui_double": {
+   "file": "img/ui_double.webp",
+   "w": 240,
+   "h": 168,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 8786
+  },
+  "ui_hand": {
+   "file": "img/ui_hand.webp",
+   "w": 158,
+   "h": 240,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 10482
+  },
+  "ui_icon_camera": {
+   "file": "img/ui_icon_camera.webp",
+   "w": 240,
+   "h": 224,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 11298
+  },
+  "ui_icon_collection": {
+   "file": "img/ui_icon_collection.webp",
+   "w": 236,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 9504
+  },
+  "ui_icon_endless": {
+   "file": "img/ui_icon_endless.webp",
+   "w": 240,
+   "h": 150,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 12998
+  },
+  "ui_icon_extradish": {
+   "file": "img/ui_icon_extradish.webp",
+   "w": 192,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 10956
+  },
+  "ui_icon_flame": {
+   "file": "img/ui_icon_flame.webp",
+   "w": 198,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 11342
+  },
+  "ui_icon_gift": {
+   "file": "img/ui_icon_gift.webp",
+   "w": 206,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 13170
+  },
+  "ui_icon_reshuffle": {
+   "file": "img/ui_icon_reshuffle.webp",
+   "w": 220,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 16086
+  },
+  "ui_icon_share": {
+   "file": "img/ui_icon_share.webp",
+   "w": 208,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 10970
+  },
+  "ui_icon_shop": {
+   "file": "img/ui_icon_shop.webp",
+   "w": 204,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 10778
+  },
+  "ui_icon_skins": {
+   "file": "img/ui_icon_skins.webp",
+   "w": 240,
+   "h": 204,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 11268
+  },
+  "ui_icon_tongs": {
+   "file": "img/ui_icon_tongs.webp",
+   "w": 228,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 15760
+  },
+  "ui_icon_undo": {
+   "file": "img/ui_icon_undo.webp",
+   "w": 236,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 13260
+  },
+  "ui_lock": {
+   "file": "img/ui_lock.webp",
+   "w": 186,
+   "h": 240,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 10184
+  },
+  "ui_logo": {
+   "file": "img/ui_logo.webp",
+   "w": 360,
+   "h": 264,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 16910
+  },
+  "ui_noads": {
+   "file": "img/ui_noads.webp",
+   "w": 236,
+   "h": 240,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 9628
+  },
+  "ui_overlay_fragile": {
+   "file": "img/ui_overlay_fragile.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10004
+  },
+  "ui_overlay_ice": {
+   "file": "img/ui_overlay_ice.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 12730
+  },
+  "ui_overlay_multipack": {
+   "file": "img/ui_overlay_multipack.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 12458
+  },
+  "ui_overlay_mystery": {
+   "file": "img/ui_overlay_mystery.webp",
+   "w": 192,
+   "h": 192,
+   "scale": 2,
+   "atlas": "Items",
+   "bytes": 10482
+  },
+  "ui_panel": {
+   "file": "img/ui_panel.webp",
+   "w": 240,
+   "h": 170,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 7068
+  },
+  "ui_plate": {
+   "file": "img/ui_plate.webp",
+   "w": 600,
+   "h": 166,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 12776
+  },
+  "ui_shutter": {
+   "file": "img/ui_shutter.webp",
+   "w": 210,
+   "h": 506,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 12524
+  },
+  "ui_sparkle": {
+   "file": "img/ui_sparkle.webp",
+   "w": 230,
+   "h": 240,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 13766
+  },
+  "ui_star": {
+   "file": "img/ui_star.webp",
+   "w": 240,
+   "h": 234,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 12358
+  },
+  "ui_star_empty": {
+   "file": "img/ui_star_empty.webp",
+   "w": 240,
+   "h": 234,
+   "scale": 2,
+   "atlas": null,
+   "bytes": 10228
+  },
+  "ui_tile": {
+   "file": "img/ui_tile.webp",
+   "w": 186,
+   "h": 200,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 9062
+  },
+  "ui_toggle": {
+   "file": "img/ui_toggle.webp",
+   "w": 240,
+   "h": 142,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 9092
+  },
+  "ui_tray_slot": {
+   "file": "img/ui_tray_slot.webp",
+   "w": 160,
+   "h": 160,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 5590
+  },
+  "ui_trophy": {
+   "file": "img/ui_trophy.webp",
+   "w": 240,
+   "h": 228,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 13316
+  },
+  "ui_video": {
+   "file": "img/ui_video.webp",
+   "w": 240,
+   "h": 196,
+   "scale": 2,
+   "atlas": "UI",
+   "bytes": 10030
+  },
+  "vessel_bar_0": {
+   "file": "img/vessel_bar_0.webp",
+   "w": 248,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 24486
+  },
+  "vessel_bar_1": {
+   "file": "img/vessel_bar_1.webp",
+   "w": 248,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 24318
+  },
+  "vessel_bar_2": {
+   "file": "img/vessel_bar_2.webp",
+   "w": 248,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 20192
+  },
+  "vessel_bar_3": {
+   "file": "img/vessel_bar_3.webp",
+   "w": 248,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 16198
+  },
+  "vessel_bathbomb_0": {
+   "file": "img/vessel_bathbomb_0.webp",
+   "w": 288,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 36280
+  },
+  "vessel_bathbomb_1": {
+   "file": "img/vessel_bathbomb_1.webp",
+   "w": 288,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 41278
+  },
+  "vessel_bathbomb_2": {
+   "file": "img/vessel_bathbomb_2.webp",
+   "w": 288,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 42730
+  },
+  "vessel_bathbomb_3": {
+   "file": "img/vessel_bathbomb_3.webp",
+   "w": 288,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 41586
+  },
+  "vessel_beans_0": {
+   "file": "img/vessel_beans_0.webp",
+   "w": 304,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 23720
+  },
+  "vessel_beans_1": {
+   "file": "img/vessel_beans_1.webp",
+   "w": 304,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 22644
+  },
+  "vessel_beans_2": {
+   "file": "img/vessel_beans_2.webp",
+   "w": 304,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21748
+  },
+  "vessel_beans_3": {
+   "file": "img/vessel_beans_3.webp",
+   "w": 304,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 23898
+  },
+  "vessel_berries_0": {
+   "file": "img/vessel_berries_0.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 28460
+  },
+  "vessel_berries_1": {
+   "file": "img/vessel_berries_1.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 29990
+  },
+  "vessel_berries_2": {
+   "file": "img/vessel_berries_2.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 30826
+  },
+  "vessel_berries_3": {
+   "file": "img/vessel_berries_3.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 26882
+  },
+  "vessel_biscuits_0": {
+   "file": "img/vessel_biscuits_0.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 32006
+  },
+  "vessel_biscuits_1": {
+   "file": "img/vessel_biscuits_1.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 26766
+  },
+  "vessel_biscuits_2": {
+   "file": "img/vessel_biscuits_2.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21806
+  },
+  "vessel_biscuits_3": {
+   "file": "img/vessel_biscuits_3.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 16668
+  },
+  "vessel_brush_0": {
+   "file": "img/vessel_brush_0.webp",
+   "w": 266,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 26658
+  },
+  "vessel_brush_1": {
+   "file": "img/vessel_brush_1.webp",
+   "w": 266,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 30238
+  },
+  "vessel_brush_2": {
+   "file": "img/vessel_brush_2.webp",
+   "w": 266,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 32068
+  },
+  "vessel_brush_3": {
+   "file": "img/vessel_brush_3.webp",
+   "w": 266,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 31588
+  },
+  "vessel_butter_0": {
+   "file": "img/vessel_butter_0.webp",
+   "w": 320,
+   "h": 230,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18970
+  },
+  "vessel_butter_1": {
+   "file": "img/vessel_butter_1.webp",
+   "w": 320,
+   "h": 230,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18918
+  },
+  "vessel_butter_2": {
+   "file": "img/vessel_butter_2.webp",
+   "w": 320,
+   "h": 230,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 19940
+  },
+  "vessel_butter_3": {
+   "file": "img/vessel_butter_3.webp",
+   "w": 320,
+   "h": 230,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 19162
+  },
+  "vessel_can_0": {
+   "file": "img/vessel_can_0.webp",
+   "w": 320,
+   "h": 138,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 8676
+  },
+  "vessel_can_1": {
+   "file": "img/vessel_can_1.webp",
+   "w": 320,
+   "h": 138,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 9898
+  },
+  "vessel_can_2": {
+   "file": "img/vessel_can_2.webp",
+   "w": 320,
+   "h": 138,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 11704
+  },
+  "vessel_can_3": {
+   "file": "img/vessel_can_3.webp",
+   "w": 320,
+   "h": 138,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12500
+  },
+  "vessel_cereal_0": {
+   "file": "img/vessel_cereal_0.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18412
+  },
+  "vessel_cereal_1": {
+   "file": "img/vessel_cereal_1.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 20548
+  },
+  "vessel_cereal_2": {
+   "file": "img/vessel_cereal_2.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 20822
+  },
+  "vessel_cereal_3": {
+   "file": "img/vessel_cereal_3.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 16664
+  },
+  "vessel_cheese_0": {
+   "file": "img/vessel_cheese_0.webp",
+   "w": 320,
+   "h": 248,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18602
+  },
+  "vessel_cheese_1": {
+   "file": "img/vessel_cheese_1.webp",
+   "w": 320,
+   "h": 248,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21996
+  },
+  "vessel_cheese_2": {
+   "file": "img/vessel_cheese_2.webp",
+   "w": 320,
+   "h": 248,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 19728
+  },
+  "vessel_cheese_3": {
+   "file": "img/vessel_cheese_3.webp",
+   "w": 320,
+   "h": 248,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 14674
+  },
+  "vessel_cottonpads_0": {
+   "file": "img/vessel_cottonpads_0.webp",
+   "w": 300,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 40310
+  },
+  "vessel_cottonpads_1": {
+   "file": "img/vessel_cottonpads_1.webp",
+   "w": 300,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 39842
+  },
+  "vessel_cottonpads_2": {
+   "file": "img/vessel_cottonpads_2.webp",
+   "w": 300,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 40716
+  },
+  "vessel_cottonpads_3": {
+   "file": "img/vessel_cottonpads_3.webp",
+   "w": 300,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 38898
+  },
+  "vessel_crisps_0": {
+   "file": "img/vessel_crisps_0.webp",
+   "w": 320,
+   "h": 200,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 30350
+  },
+  "vessel_crisps_1": {
+   "file": "img/vessel_crisps_1.webp",
+   "w": 320,
+   "h": 200,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 29322
+  },
+  "vessel_crisps_2": {
+   "file": "img/vessel_crisps_2.webp",
+   "w": 320,
+   "h": 200,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 24138
+  },
+  "vessel_crisps_3": {
+   "file": "img/vessel_crisps_3.webp",
+   "w": 320,
+   "h": 200,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 20056
+  },
+  "vessel_eggs_0": {
+   "file": "img/vessel_eggs_0.webp",
+   "w": 320,
+   "h": 150,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 10048
+  },
+  "vessel_eggs_1": {
+   "file": "img/vessel_eggs_1.webp",
+   "w": 320,
+   "h": 150,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 11078
+  },
+  "vessel_eggs_2": {
+   "file": "img/vessel_eggs_2.webp",
+   "w": 320,
+   "h": 150,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 11952
+  },
+  "vessel_eggs_3": {
+   "file": "img/vessel_eggs_3.webp",
+   "w": 320,
+   "h": 150,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 13484
+  },
+  "vessel_facemask_0": {
+   "file": "img/vessel_facemask_0.webp",
+   "w": 320,
+   "h": 256,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18820
+  },
+  "vessel_facemask_1": {
+   "file": "img/vessel_facemask_1.webp",
+   "w": 320,
+   "h": 256,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 20852
+  },
+  "vessel_facemask_2": {
+   "file": "img/vessel_facemask_2.webp",
+   "w": 320,
+   "h": 256,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21204
+  },
+  "vessel_facemask_3": {
+   "file": "img/vessel_facemask_3.webp",
+   "w": 320,
+   "h": 256,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 19980
+  },
+  "vessel_flour_0": {
+   "file": "img/vessel_flour_0.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 9312
+  },
+  "vessel_flour_1": {
+   "file": "img/vessel_flour_1.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 9992
+  },
+  "vessel_flour_2": {
+   "file": "img/vessel_flour_2.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 10406
+  },
+  "vessel_flour_3": {
+   "file": "img/vessel_flour_3.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 10120
+  },
+  "vessel_hairclip_0": {
+   "file": "img/vessel_hairclip_0.webp",
+   "w": 320,
+   "h": 148,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 9382
+  },
+  "vessel_hairclip_1": {
+   "file": "img/vessel_hairclip_1.webp",
+   "w": 320,
+   "h": 148,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 11010
+  },
+  "vessel_hairclip_2": {
+   "file": "img/vessel_hairclip_2.webp",
+   "w": 320,
+   "h": 148,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12590
+  },
+  "vessel_hairclip_3": {
+   "file": "img/vessel_hairclip_3.webp",
+   "w": 320,
+   "h": 148,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12420
+  },
+  "vessel_honey_0": {
+   "file": "img/vessel_honey_0.webp",
+   "w": 320,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 31622
+  },
+  "vessel_honey_1": {
+   "file": "img/vessel_honey_1.webp",
+   "w": 320,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 28860
+  },
+  "vessel_honey_2": {
+   "file": "img/vessel_honey_2.webp",
+   "w": 320,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 23832
+  },
+  "vessel_honey_3": {
+   "file": "img/vessel_honey_3.webp",
+   "w": 320,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 19658
+  },
+  "vessel_juice_0": {
+   "file": "img/vessel_juice_0.webp",
+   "w": 226,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 28792
+  },
+  "vessel_juice_1": {
+   "file": "img/vessel_juice_1.webp",
+   "w": 226,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25936
+  },
+  "vessel_juice_2": {
+   "file": "img/vessel_juice_2.webp",
+   "w": 226,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 22008
+  },
+  "vessel_juice_3": {
+   "file": "img/vessel_juice_3.webp",
+   "w": 226,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18584
+  },
+  "vessel_lettuce_0": {
+   "file": "img/vessel_lettuce_0.webp",
+   "w": 320,
+   "h": 198,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 23162
+  },
+  "vessel_lettuce_1": {
+   "file": "img/vessel_lettuce_1.webp",
+   "w": 320,
+   "h": 198,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 32034
+  },
+  "vessel_lettuce_2": {
+   "file": "img/vessel_lettuce_2.webp",
+   "w": 320,
+   "h": 198,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 38272
+  },
+  "vessel_lettuce_3": {
+   "file": "img/vessel_lettuce_3.webp",
+   "w": 320,
+   "h": 198,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 38356
+  },
+  "vessel_lipstick_0": {
+   "file": "img/vessel_lipstick_0.webp",
+   "w": 320,
+   "h": 272,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 31276
+  },
+  "vessel_lipstick_1": {
+   "file": "img/vessel_lipstick_1.webp",
+   "w": 320,
+   "h": 272,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 30750
+  },
+  "vessel_lipstick_2": {
+   "file": "img/vessel_lipstick_2.webp",
+   "w": 320,
+   "h": 272,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 30060
+  },
+  "vessel_lipstick_3": {
+   "file": "img/vessel_lipstick_3.webp",
+   "w": 320,
+   "h": 272,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 28616
+  },
+  "vessel_lotion_0": {
+   "file": "img/vessel_lotion_0.webp",
+   "w": 320,
+   "h": 212,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 24156
+  },
+  "vessel_lotion_1": {
+   "file": "img/vessel_lotion_1.webp",
+   "w": 320,
+   "h": 212,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25710
+  },
+  "vessel_lotion_2": {
+   "file": "img/vessel_lotion_2.webp",
+   "w": 320,
+   "h": 212,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 27836
+  },
+  "vessel_lotion_3": {
+   "file": "img/vessel_lotion_3.webp",
+   "w": 320,
+   "h": 212,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 27926
+  },
+  "vessel_milk_0": {
+   "file": "img/vessel_milk_0.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 30370
+  },
+  "vessel_milk_1": {
+   "file": "img/vessel_milk_1.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 26580
+  },
+  "vessel_milk_2": {
+   "file": "img/vessel_milk_2.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 22260
+  },
+  "vessel_milk_3": {
+   "file": "img/vessel_milk_3.webp",
+   "w": 252,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 17134
+  },
+  "vessel_noodles_0": {
+   "file": "img/vessel_noodles_0.webp",
+   "w": 320,
+   "h": 218,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 27144
+  },
+  "vessel_noodles_1": {
+   "file": "img/vessel_noodles_1.webp",
+   "w": 320,
+   "h": 218,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25066
+  },
+  "vessel_noodles_2": {
+   "file": "img/vessel_noodles_2.webp",
+   "w": 320,
+   "h": 218,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21264
+  },
+  "vessel_noodles_3": {
+   "file": "img/vessel_noodles_3.webp",
+   "w": 320,
+   "h": 218,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 19554
+  },
+  "vessel_pasta_0": {
+   "file": "img/vessel_pasta_0.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18502
+  },
+  "vessel_pasta_1": {
+   "file": "img/vessel_pasta_1.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21202
+  },
+  "vessel_pasta_2": {
+   "file": "img/vessel_pasta_2.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21890
+  },
+  "vessel_pasta_3": {
+   "file": "img/vessel_pasta_3.webp",
+   "w": 190,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18040
+  },
+  "vessel_perfume_0": {
+   "file": "img/vessel_perfume_0.webp",
+   "w": 320,
+   "h": 188,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 8574
+  },
+  "vessel_perfume_1": {
+   "file": "img/vessel_perfume_1.webp",
+   "w": 320,
+   "h": 188,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12704
+  },
+  "vessel_perfume_2": {
+   "file": "img/vessel_perfume_2.webp",
+   "w": 320,
+   "h": 188,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 15660
+  },
+  "vessel_perfume_3": {
+   "file": "img/vessel_perfume_3.webp",
+   "w": 320,
+   "h": 188,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18280
+  },
+  "vessel_polish_0": {
+   "file": "img/vessel_polish_0.webp",
+   "w": 316,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 21072
+  },
+  "vessel_polish_1": {
+   "file": "img/vessel_polish_1.webp",
+   "w": 316,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 22882
+  },
+  "vessel_polish_2": {
+   "file": "img/vessel_polish_2.webp",
+   "w": 316,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25330
+  },
+  "vessel_polish_3": {
+   "file": "img/vessel_polish_3.webp",
+   "w": 316,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 27726
+  },
+  "vessel_rice_0": {
+   "file": "img/vessel_rice_0.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 26570
+  },
+  "vessel_rice_1": {
+   "file": "img/vessel_rice_1.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 24850
+  },
+  "vessel_rice_2": {
+   "file": "img/vessel_rice_2.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25338
+  },
+  "vessel_rice_3": {
+   "file": "img/vessel_rice_3.webp",
+   "w": 276,
+   "h": 320,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 18450
+  },
+  "vessel_sauce_0": {
+   "file": "img/vessel_sauce_0.webp",
+   "w": 320,
+   "h": 170,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 7856
+  },
+  "vessel_sauce_1": {
+   "file": "img/vessel_sauce_1.webp",
+   "w": 320,
+   "h": 170,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 9378
+  },
+  "vessel_sauce_2": {
+   "file": "img/vessel_sauce_2.webp",
+   "w": 320,
+   "h": 170,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12114
+  },
+  "vessel_sauce_3": {
+   "file": "img/vessel_sauce_3.webp",
+   "w": 320,
+   "h": 170,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 13672
+  },
+  "vessel_shampoo_0": {
+   "file": "img/vessel_shampoo_0.webp",
+   "w": 320,
+   "h": 206,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 27318
+  },
+  "vessel_shampoo_1": {
+   "file": "img/vessel_shampoo_1.webp",
+   "w": 320,
+   "h": 206,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25276
+  },
+  "vessel_shampoo_2": {
+   "file": "img/vessel_shampoo_2.webp",
+   "w": 320,
+   "h": 206,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 23046
+  },
+  "vessel_shampoo_3": {
+   "file": "img/vessel_shampoo_3.webp",
+   "w": 320,
+   "h": 206,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 19618
+  },
+  "vessel_snack_0": {
+   "file": "img/vessel_snack_0.webp",
+   "w": 320,
+   "h": 184,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12530
+  },
+  "vessel_snack_1": {
+   "file": "img/vessel_snack_1.webp",
+   "w": 320,
+   "h": 184,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12866
+  },
+  "vessel_snack_2": {
+   "file": "img/vessel_snack_2.webp",
+   "w": 320,
+   "h": 184,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 13420
+  },
+  "vessel_snack_3": {
+   "file": "img/vessel_snack_3.webp",
+   "w": 320,
+   "h": 184,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 13782
+  },
+  "vessel_soap_0": {
+   "file": "img/vessel_soap_0.webp",
+   "w": 320,
+   "h": 172,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 6276
+  },
+  "vessel_soap_1": {
+   "file": "img/vessel_soap_1.webp",
+   "w": 320,
+   "h": 172,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 7292
+  },
+  "vessel_soap_2": {
+   "file": "img/vessel_soap_2.webp",
+   "w": 320,
+   "h": 172,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 8572
+  },
+  "vessel_soap_3": {
+   "file": "img/vessel_soap_3.webp",
+   "w": 320,
+   "h": 172,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 9002
+  },
+  "vessel_spice_0": {
+   "file": "img/vessel_spice_0.webp",
+   "w": 320,
+   "h": 234,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 10716
+  },
+  "vessel_spice_1": {
+   "file": "img/vessel_spice_1.webp",
+   "w": 320,
+   "h": 234,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12434
+  },
+  "vessel_spice_2": {
+   "file": "img/vessel_spice_2.webp",
+   "w": 320,
+   "h": 234,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 13894
+  },
+  "vessel_spice_3": {
+   "file": "img/vessel_spice_3.webp",
+   "w": 320,
+   "h": 234,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 15056
+  },
+  "vessel_sponge_0": {
+   "file": "img/vessel_sponge_0.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 33064
+  },
+  "vessel_sponge_1": {
+   "file": "img/vessel_sponge_1.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 37896
+  },
+  "vessel_sponge_2": {
+   "file": "img/vessel_sponge_2.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 39122
+  },
+  "vessel_sponge_3": {
+   "file": "img/vessel_sponge_3.webp",
+   "w": 320,
+   "h": 270,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 37054
+  },
+  "vessel_tea_0": {
+   "file": "img/vessel_tea_0.webp",
+   "w": 320,
+   "h": 108,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 6100
+  },
+  "vessel_tea_1": {
+   "file": "img/vessel_tea_1.webp",
+   "w": 320,
+   "h": 108,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 6626
+  },
+  "vessel_tea_2": {
+   "file": "img/vessel_tea_2.webp",
+   "w": 320,
+   "h": 108,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 7282
+  },
+  "vessel_tea_3": {
+   "file": "img/vessel_tea_3.webp",
+   "w": 320,
+   "h": 108,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 7398
+  },
+  "vessel_water_0": {
+   "file": "img/vessel_water_0.webp",
+   "w": 320,
+   "h": 178,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12088
+  },
+  "vessel_water_1": {
+   "file": "img/vessel_water_1.webp",
+   "w": 320,
+   "h": 178,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 12680
+  },
+  "vessel_water_2": {
+   "file": "img/vessel_water_2.webp",
+   "w": 320,
+   "h": 178,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 13600
+  },
+  "vessel_water_3": {
+   "file": "img/vessel_water_3.webp",
+   "w": 320,
+   "h": 178,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 14426
+  },
+  "vessel_yogurt_0": {
+   "file": "img/vessel_yogurt_0.webp",
+   "w": 320,
+   "h": 196,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 26404
+  },
+  "vessel_yogurt_1": {
+   "file": "img/vessel_yogurt_1.webp",
+   "w": 320,
+   "h": 196,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25454
+  },
+  "vessel_yogurt_2": {
+   "file": "img/vessel_yogurt_2.webp",
+   "w": 320,
+   "h": 196,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 26800
+  },
+  "vessel_yogurt_3": {
+   "file": "img/vessel_yogurt_3.webp",
+   "w": 320,
+   "h": 196,
+   "scale": 2,
+   "atlas": "Rack",
+   "bytes": 25786
+  }
+ },
+ "sounds": {
+  "amb_bathroom": {
+   "files": [
+    "audio/amb_bathroom_1.mp3"
+   ],
+   "durations": [
+    29.048
+   ],
+   "channels": 2,
+   "bytes": 348935
+  },
+  "amb_fridge": {
+   "files": [
+    "audio/amb_fridge_1.mp3"
+   ],
+   "durations": [
+    29.048
+   ],
+   "channels": 2,
+   "bytes": 348935
+  },
+  "amb_kitchen": {
+   "files": [
+    "audio/amb_kitchen_1.mp3"
+   ],
+   "durations": [
+    29.048
+   ],
+   "channels": 2,
+   "bytes": 348935
+  },
+  "music_lofi": {
+   "files": [
+    "audio/music_lofi_1.mp3",
+    "audio/music_lofi_2.mp3",
+    "audio/music_lofi_3.mp3",
+    "audio/music_lofi_4.mp3",
+    "audio/music_lofi_5.mp3",
+    "audio/music_lofi_6.mp3"
+   ],
+   "durations": [
+    59.141,
+    59.141,
+    59.141,
+    59.141,
+    59.141,
+    59.141
+   ],
+   "channels": 2,
+   "bytes": 4258428
+  },
+  "sfx_bag_reveal": {
+   "files": [
+    "audio/sfx_bag_reveal_1.mp3",
+    "audio/sfx_bag_reveal_2.mp3"
+   ],
+   "durations": [
+    0.608,
+    0.664
+   ],
+   "channels": 1,
+   "bytes": 11370
+  },
+  "sfx_belt_full": {
+   "files": [
+    "audio/sfx_belt_full_1.mp3"
+   ],
+   "durations": [
+    0.48
+   ],
+   "channels": 1,
+   "bytes": 4431
+  },
+  "sfx_blocked": {
+   "files": [
+    "audio/sfx_blocked_1.mp3",
+    "audio/sfx_blocked_2.mp3"
+   ],
+   "durations": [
+    0.285,
+    0.271
+   ],
+   "channels": 1,
+   "bytes": 5518
+  },
+  "sfx_booster_helper": {
+   "files": [
+    "audio/sfx_booster_helper_1.mp3",
+    "audio/sfx_booster_helper_2.mp3"
+   ],
+   "durations": [
+    0.807,
+    0.694
+   ],
+   "channels": 1,
+   "bytes": 13042
+  },
+  "sfx_booster_slot": {
+   "files": [
+    "audio/sfx_booster_slot_1.mp3",
+    "audio/sfx_booster_slot_2.mp3"
+   ],
+   "durations": [
+    0.783,
+    0.744
+   ],
+   "channels": 1,
+   "bytes": 13251
+  },
+  "sfx_booster_undo": {
+   "files": [
+    "audio/sfx_booster_undo_1.mp3",
+    "audio/sfx_booster_undo_2.mp3"
+   ],
+   "durations": [
+    0.488,
+    0.403
+   ],
+   "channels": 1,
+   "bytes": 8235
+  },
+  "sfx_box_open": {
+   "files": [
+    "audio/sfx_box_open_1.mp3",
+    "audio/sfx_box_open_2.mp3"
+   ],
+   "durations": [
+    0.49,
+    0.554
+   ],
+   "channels": 1,
+   "bytes": 9489
+  },
+  "sfx_card_reveal": {
+   "files": [
+    "audio/sfx_card_reveal_1.mp3"
+   ],
+   "durations": [
+    0.248
+   ],
+   "channels": 1,
+   "bytes": 2550
+  },
+  "sfx_coin_tick": {
+   "files": [
+    "audio/sfx_coin_tick_1.mp3",
+    "audio/sfx_coin_tick_2.mp3",
+    "audio/sfx_coin_tick_3.mp3"
+   ],
+   "durations": [
+    0.441,
+    0.428,
+    0.48
+   ],
+   "channels": 1,
+   "bytes": 12457
+  },
+  "sfx_complete_chime": {
+   "files": [
+    "audio/sfx_complete_chime_1.mp3",
+    "audio/sfx_complete_chime_2.mp3"
+   ],
+   "durations": [
+    1.2,
+    1.2
+   ],
+   "channels": 1,
+   "bytes": 20148
+  },
+  "sfx_container_arrive": {
+   "files": [
+    "audio/sfx_container_arrive_1.mp3",
+    "audio/sfx_container_arrive_2.mp3"
+   ],
+   "durations": [
+    0.216,
+    0.48
+   ],
+   "channels": 1,
+   "bytes": 6772
+  },
+  "sfx_door_open": {
+   "files": [
+    "audio/sfx_door_open_1.mp3"
+   ],
+   "durations": [
+    1.185
+   ],
+   "channels": 1,
+   "bytes": 10074
+  },
+  "sfx_fail": {
+   "files": [
+    "audio/sfx_fail_1.mp3",
+    "audio/sfx_fail_2.mp3"
+   ],
+   "durations": [
+    1,
+    0.478
+   ],
+   "channels": 1,
+   "bytes": 13042
+  },
+  "sfx_golden": {
+   "files": [
+    "audio/sfx_golden_1.mp3"
+   ],
+   "durations": [
+    1.088
+   ],
+   "channels": 1,
+   "bytes": 9238
+  },
+  "sfx_ice_crack": {
+   "files": [
+    "audio/sfx_ice_crack_1.mp3",
+    "audio/sfx_ice_crack_2.mp3"
+   ],
+   "durations": [
+    0.509,
+    0.449
+   ],
+   "channels": 1,
+   "bytes": 8862
+  },
+  "sfx_lane_tick": {
+   "files": [
+    "audio/sfx_lane_tick_1.mp3",
+    "audio/sfx_lane_tick_2.mp3",
+    "audio/sfx_lane_tick_3.mp3"
+   ],
+   "durations": [
+    0.393,
+    0.247,
+    0.377
+   ],
+   "channels": 1,
+   "bytes": 9949
+  },
+  "sfx_lid_click": {
+   "files": [
+    "audio/sfx_lid_click_1.mp3",
+    "audio/sfx_lid_click_2.mp3"
+   ],
+   "durations": [
+    0.336,
+    0.128
+   ],
+   "channels": 1,
+   "bytes": 4682
+  },
+  "sfx_lineup_go": {
+   "files": [
+    "audio/sfx_lineup_go_1.mp3",
+    "audio/sfx_lineup_go_2.mp3"
+   ],
+   "durations": [
+    0.513,
+    0.561
+   ],
+   "channels": 1,
+   "bytes": 9698
+  },
+  "sfx_lineup_ready": {
+   "files": [
+    "audio/sfx_lineup_ready_1.mp3"
+   ],
+   "durations": [
+    0.8
+   ],
+   "channels": 1,
+   "bytes": 6939
+  },
+  "sfx_pick_bag": {
+   "files": [
+    "audio/sfx_pick_bag_1.mp3",
+    "audio/sfx_pick_bag_2.mp3",
+    "audio/sfx_pick_bag_3.mp3"
+   ],
+   "durations": [
+    0.473,
+    0.463,
+    0.533
+   ],
+   "channels": 1,
+   "bytes": 13502
+  },
+  "sfx_pick_card": {
+   "files": [
+    "audio/sfx_pick_card_1.mp3",
+    "audio/sfx_pick_card_2.mp3",
+    "audio/sfx_pick_card_3.mp3"
+   ],
+   "durations": [
+    0.439,
+    0.445,
+    0.44
+   ],
+   "channels": 1,
+   "bytes": 12248
+  },
+  "sfx_pick_glass": {
+   "files": [
+    "audio/sfx_pick_glass_1.mp3",
+    "audio/sfx_pick_glass_2.mp3",
+    "audio/sfx_pick_glass_3.mp3"
+   ],
+   "durations": [
+    0.262,
+    0.215,
+    0.15
+   ],
+   "channels": 1,
+   "bytes": 6814
+  },
+  "sfx_pick_metal": {
+   "files": [
+    "audio/sfx_pick_metal_1.mp3",
+    "audio/sfx_pick_metal_2.mp3",
+    "audio/sfx_pick_metal_3.mp3"
+   ],
+   "durations": [
+    0.381,
+    0.14,
+    0.169
+   ],
+   "channels": 1,
+   "bytes": 7232
+  },
+  "sfx_pick_plastic": {
+   "files": [
+    "audio/sfx_pick_plastic_1.mp3",
+    "audio/sfx_pick_plastic_2.mp3",
+    "audio/sfx_pick_plastic_3.mp3"
+   ],
+   "durations": [
+    0.268,
+    0.361,
+    0.48
+   ],
+   "channels": 1,
+   "bytes": 10576
+  },
+  "sfx_pick_soft": {
+   "files": [
+    "audio/sfx_pick_soft_1.mp3",
+    "audio/sfx_pick_soft_2.mp3",
+    "audio/sfx_pick_soft_3.mp3"
+   ],
+   "durations": [
+    0.441,
+    0.442,
+    0.378
+   ],
+   "channels": 1,
+   "bytes": 11621
+  },
+  "sfx_place_bag": {
+   "files": [
+    "audio/sfx_place_bag_1.mp3",
+    "audio/sfx_place_bag_2.mp3",
+    "audio/sfx_place_bag_3.mp3"
+   ],
+   "durations": [
+    0.483,
+    0.6,
+    0.439
+   ],
+   "channels": 1,
+   "bytes": 13711
+  },
+  "sfx_place_card": {
+   "files": [
+    "audio/sfx_place_card_1.mp3",
+    "audio/sfx_place_card_2.mp3",
+    "audio/sfx_place_card_3.mp3"
+   ],
+   "durations": [
+    0.261,
+    0.239,
+    0.288
+   ],
+   "channels": 1,
+   "bytes": 8068
+  },
+  "sfx_place_glass": {
+   "files": [
+    "audio/sfx_place_glass_1.mp3",
+    "audio/sfx_place_glass_2.mp3",
+    "audio/sfx_place_glass_3.mp3"
+   ],
+   "durations": [
+    0.284,
+    0.292,
+    0.255
+   ],
+   "channels": 1,
+   "bytes": 8277
+  },
+  "sfx_place_metal": {
+   "files": [
+    "audio/sfx_place_metal_1.mp3",
+    "audio/sfx_place_metal_2.mp3",
+    "audio/sfx_place_metal_3.mp3"
+   ],
+   "durations": [
+    0.398,
+    0.261,
+    0.188
+   ],
+   "channels": 1,
+   "bytes": 8695
+  },
+  "sfx_place_plastic": {
+   "files": [
+    "audio/sfx_place_plastic_1.mp3",
+    "audio/sfx_place_plastic_2.mp3",
+    "audio/sfx_place_plastic_3.mp3"
+   ],
+   "durations": [
+    0.344,
+    0.391,
+    0.403
+   ],
+   "channels": 1,
+   "bytes": 10785
+  },
+  "sfx_place_soft": {
+   "files": [
+    "audio/sfx_place_soft_1.mp3",
+    "audio/sfx_place_soft_2.mp3",
+    "audio/sfx_place_soft_3.mp3"
+   ],
+   "durations": [
+    0.147,
+    0.407,
+    0.48
+   ],
+   "channels": 1,
+   "bytes": 9949
+  },
+  "sfx_pour_grains": {
+   "files": [
+    "audio/sfx_pour_grains_1.mp3",
+    "audio/sfx_pour_grains_2.mp3"
+   ],
+   "durations": [
+    1.123,
+    1.081
+   ],
+   "channels": 1,
+   "bytes": 18685
+  },
+  "sfx_pour_hard": {
+   "files": [
+    "audio/sfx_pour_hard_1.mp3",
+    "audio/sfx_pour_hard_2.mp3"
+   ],
+   "durations": [
+    0.964,
+    0.912
+   ],
+   "channels": 1,
+   "bytes": 15968
+  },
+  "sfx_pour_liquid": {
+   "files": [
+    "audio/sfx_pour_liquid_1.mp3",
+    "audio/sfx_pour_liquid_2.mp3"
+   ],
+   "durations": [
+    0.757,
+    0.806
+   ],
+   "channels": 1,
+   "bytes": 13460
+  },
+  "sfx_purchase": {
+   "files": [
+    "audio/sfx_purchase_1.mp3"
+   ],
+   "durations": [
+    0.538
+   ],
+   "channels": 1,
+   "bytes": 4849
+  },
+  "sfx_reel_stop": {
+   "files": [
+    "audio/sfx_reel_stop_1.mp3",
+    "audio/sfx_reel_stop_2.mp3",
+    "audio/sfx_reel_stop_3.mp3"
+   ],
+   "durations": [
+    0.423,
+    0.437,
+    0.458
+   ],
+   "channels": 1,
+   "bytes": 12248
+  },
+  "sfx_reshuffle": {
+   "files": [
+    "audio/sfx_reshuffle_1.mp3"
+   ],
+   "durations": [
+    0.752
+   ],
+   "channels": 1,
+   "bytes": 6521
+  },
+  "sfx_reward": {
+   "files": [
+    "audio/sfx_reward_1.mp3",
+    "audio/sfx_reward_2.mp3"
+   ],
+   "durations": [
+    0.668,
+    1.08
+   ],
+   "channels": 1,
+   "bytes": 15132
+  },
+  "sfx_rush_whoosh": {
+   "files": [
+    "audio/sfx_rush_whoosh_1.mp3"
+   ],
+   "durations": [
+    0.556
+   ],
+   "channels": 1,
+   "bytes": 5058
+  },
+  "sfx_shelf_slide": {
+   "files": [
+    "audio/sfx_shelf_slide_1.mp3",
+    "audio/sfx_shelf_slide_2.mp3"
+   ],
+   "durations": [
+    0.51,
+    0.716
+   ],
+   "channels": 1,
+   "bytes": 10952
+  },
+  "sfx_shutter_open": {
+   "files": [
+    "audio/sfx_shutter_open_1.mp3",
+    "audio/sfx_shutter_open_2.mp3"
+   ],
+   "durations": [
+    0.619,
+    0.422
+   ],
+   "channels": 1,
+   "bytes": 9489
+  },
+  "sfx_star_pop": {
+   "files": [
+    "audio/sfx_star_pop_1.mp3",
+    "audio/sfx_star_pop_2.mp3",
+    "audio/sfx_star_pop_3.mp3"
+   ],
+   "durations": [
+    0.133,
+    0.48,
+    0.48
+   ],
+   "channels": 1,
+   "bytes": 10576
+  },
+  "sfx_tape_cut": {
+   "files": [
+    "audio/sfx_tape_cut_1.mp3",
+    "audio/sfx_tape_cut_2.mp3"
+   ],
+   "durations": [
+    0.419,
+    0.433
+   ],
+   "channels": 1,
+   "bytes": 8026
+  },
+  "sfx_tongs": {
+   "files": [
+    "audio/sfx_tongs_1.mp3",
+    "audio/sfx_tongs_2.mp3"
+   ],
+   "durations": [
+    0.304,
+    0.118
+   ],
+   "channels": 1,
+   "bytes": 4473
+  },
+  "sfx_tray_drop": {
+   "files": [
+    "audio/sfx_tray_drop_1.mp3",
+    "audio/sfx_tray_drop_2.mp3"
+   ],
+   "durations": [
+    0.36,
+    0.235
+   ],
+   "channels": 1,
+   "bytes": 5936
+  },
+  "sfx_wrap_tear": {
+   "files": [
+    "audio/sfx_wrap_tear_1.mp3",
+    "audio/sfx_wrap_tear_2.mp3"
+   ],
+   "durations": [
+    0.491,
+    0.645
+   ],
+   "channels": 1,
+   "bytes": 10116
+  },
+  "sting_level_complete": {
+   "files": [
+    "audio/sting_level_complete_1.mp3"
+   ],
+   "durations": [
+    2
+   ],
+   "channels": 1,
+   "bytes": 24808
+  },
+  "sting_room_complete": {
+   "files": [
+    "audio/sting_room_complete_1.mp3"
+   ],
+   "durations": [
+    3.652
+   ],
+   "channels": 1,
+   "bytes": 44556
+  },
+  "sting_streak_reward": {
+   "files": [
+    "audio/sting_streak_reward_1.mp3"
+   ],
+   "durations": [
+    2.48
+   ],
+   "channels": 1,
+   "bytes": 30450
+  },
+  "sting_zone_complete": {
+   "files": [
+    "audio/sting_zone_complete_1.mp3"
+   ],
+   "durations": [
+    2.76
+   ],
+   "channels": 1,
+   "bytes": 33898
+  },
+  "voice_all_stocked": {
+   "files": [
+    "audio/voice_all_stocked_1.mp3"
+   ],
+   "durations": [
+    1.6
+   ],
+   "channels": 1,
+   "bytes": 20106
+  },
+  "voice_beautiful": {
+   "files": [
+    "audio/voice_beautiful_1.mp3"
+   ],
+   "durations": [
+    2.08
+   ],
+   "channels": 1,
+   "bytes": 25748
+  },
+  "voice_flawless": {
+   "files": [
+    "audio/voice_flawless_1.mp3"
+   ],
+   "durations": [
+    1.175
+   ],
+   "channels": 1,
+   "bytes": 14777
+  },
+  "voice_just_right": {
+   "files": [
+    "audio/voice_just_right_1.mp3"
+   ],
+   "durations": [
+    1.66
+   ],
+   "channels": 1,
+   "bytes": 20733
+  },
+  "voice_line_up": {
+   "files": [
+    "audio/voice_line_up_1.mp3"
+   ],
+   "durations": [
+    1.84
+   ],
+   "channels": 1,
+   "bytes": 22927
+  },
+  "voice_lovely": {
+   "files": [
+    "audio/voice_lovely_1.mp3"
+   ],
+   "durations": [
+    1.173
+   ],
+   "channels": 1,
+   "bytes": 14777
+  },
+  "voice_perfect": {
+   "files": [
+    "audio/voice_perfect_1.mp3"
+   ],
+   "durations": [
+    1.636
+   ],
+   "channels": 1,
+   "bytes": 20419
+  },
+  "voice_restock_rush": {
+   "files": [
+    "audio/voice_restock_rush_1.mp3"
+   ],
+   "durations": [
+    1.356
+   ],
+   "channels": 1,
+   "bytes": 16971
+  },
+  "voice_room_done": {
+   "files": [
+    "audio/voice_room_done_1.mp3"
+   ],
+   "durations": [
+    1.513
+   ],
+   "channels": 1,
+   "bytes": 18852
+  },
+  "voice_so_neat": {
+   "files": [
+    "audio/voice_so_neat_1.mp3"
+   ],
+   "durations": [
+    1.673
+   ],
+   "channels": 1,
+   "bytes": 21046
+  },
+  "voice_so_satisfying": {
+   "files": [
+    "audio/voice_so_satisfying_1.mp3"
+   ],
+   "durations": [
+    1.28
+   ],
+   "channels": 1,
+   "bytes": 16030
+  },
+  "voice_tidy": {
+   "files": [
+    "audio/voice_tidy_1.mp3"
+   ],
+   "durations": [
+    1.059
+   ],
+   "channels": 1,
+   "bytes": 13523
+  }
+ },
+ "catalogs": {
+  "art_boxes": "catalog/art_boxes.json",
+  "items": "catalog/items.json",
+  "rooms": "catalog/rooms.json",
+  "shelf_shapes": "catalog/shelf_shapes.json",
+  "skins": "catalog/skins.json"
+ }
+}
